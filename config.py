@@ -1,2 +1,4 @@
-TOKEN = "7715104452:AAHwlXod3OCdhYTU5ylfjnrW2XJihsy_RWU"
-CHAT_ID = "@dicasbetia"
+import os
+
+TOKEN = os.getenv("TOKEN")
+CHAT_ID = os.getenv("CHAT_ID")
